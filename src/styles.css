@@ -221,8 +221,15 @@ button:focus-visible, a:focus-visible { outline: 3px solid #e6a3a6; outline-offs
   .hero { margin-right: 18px; margin-left: 18px; padding-left: 42px; }
   .hero-art { width: 41%; right: -3%; transform: scale(.9); transform-origin: center right; }
   .hero h1 { font-size: 34px; }
+  .setup-grid { grid-template-columns: 1fr; }
+  .setup-aside { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
+  .model-options { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .exam-layout { grid-template-columns: minmax(0, 1fr) 265px; gap: 12px; padding-right: 13px; padding-left: 13px; }
   .question-body { padding-right: 19px; padding-left: 19px; }.question-controls { padding-right: 16px; padding-left: 16px; }.control-center { gap: 7px; }
+}
+@media (max-width: 760px) {
+  .setup-aside { grid-template-columns: 1fr; }
+  .model-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   .topbar { height: 62px; padding: 0 18px; }.brand { font-size: 18px; }.topbar-note { display: none; }
