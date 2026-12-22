@@ -104,7 +104,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid #e6a3a6; outline-offs
 .model-options button.selected { background: #fffafa; border-color: #df9b9e; box-shadow: 0 0 0 2px #bd26310a; }
 .model-options button.selected strong { color: var(--red); }
 .selection-summary { display: flex; justify-content: space-between; padding: 13px 1px 12px; color: #77727a; font-size: 10px; }
-.selection-summary span { display: flex; align-items: center; gap: 6px;   .model-options { grid-template-columns: repeat(3, 1fr); }
 .selection-summary span { display: flex; align-items: center; gap: 6px; }
 .selection-summary svg { color: #a49da3; }
 .selection-summary strong { color: #3b383d; }
